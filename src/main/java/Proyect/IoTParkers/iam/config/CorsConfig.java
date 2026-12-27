@@ -14,7 +14,7 @@ public class CorsConfig {
     CorsConfigurationSource corsConfigurationSource() {
         var cfg = new org.springframework.web.cors.CorsConfiguration();
 
-        cfg.setAllowedOrigins(List.of("http://localhost:4200", "https://carga-safe.web.app"));
+        cfg.setAllowedOrigins(List.of("http://localhost:4200", "https://cargasafe.web.app", "https://cargasafe.firebaseapp.com"));
         cfg.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"));
         cfg.setAllowedHeaders(List.of("Authorization", "Content-Type"));
         cfg.setAllowCredentials(true);
